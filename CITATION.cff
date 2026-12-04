@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite the paper and the dataset."
+title: "LIBS_slurry_Robominers: data, scripts and 3D models for an in-line LIBS analyzer for mining brines and slurries"
+authors:
+  - family-names: Burlet
+    given-names: Christian
+    affiliation: "Geological Survey of Belgium, Royal Belgian Institute of Natural Sciences"
+license: CC-BY-4.0
+doi: 10.5281/zenodo.21965951
+repository-code: "https://github.com/Niphargusproject/LIBS_slurry_Robominers"
+keywords:
+  - LIBS
+  - laser-induced breakdown spectroscopy
+  - slurry
+  - brine
+  - lithium
+  - mining
+  - in-line analysis
+preferred-citation:
+  type: article
+  title: "Development of a LIBS spectrometer for in-line chemical analysis of confined mining brines and slurries"
+  journal: "Journal of Analytical Atomic Spectrometry"
+  status: submitted
+  authors:
+    - family-names: Burlet
+      given-names: Christian
+    - family-names: de Waard
+      given-names: Bob
+    - family-names: Pinkse
+      given-names: Tobias
+    - family-names: Stasi
+      given-names: Giorgia
+    - family-names: Vanbrabant
+      given-names: Yves
+    - family-names: Aaltonen
+      given-names: Jussi
+    - family-names: Salomaa
+      given-names: Tuomas
+    - family-names: Hakonen-Milosevic
+      given-names: Kalle
+    - family-names: Nikolov
+      given-names: Kaloyan
+    - family-names: Rossi
+      given-names: Claudio
+    - family-names: Pirard
+      given-names: Eric

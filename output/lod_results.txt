@@ -1,0 +1,39 @@
+================================================================================================
+CALIBRATIONS AND LIMITS OF DETECTION      LOD = 3.3 * s_y/x / slope
+================================================================================================
+data set                         metric    npts    range   slope /ppm      R2  LOD (ppm)
+------------------------------------------------------------------------------------------------
+Synthetic KCl/LiCl (0-82 ppm Li) Li_raw      12       82        3.667   0.362      123.8
+Synthetic KCl/LiCl (0-82 ppm Li) Li_Ha       12       82    0.0009828   0.994        7.0
+Synthetic KCl/LiCl (0-82 ppm Li) Li_TAN      12       82     8.34e-07   0.952       20.9
+Synthetic KCl/LiCl (0-82 ppm Li) Li_cont     12       82     0.002801   0.951       21.2
+Synthetic KCl/LiCl (0-82 ppm Li) Li_SNV      12       82     0.008689   0.994        7.0
+Synthetic KCl/LiCl (0-82 ppm Li) K_raw       12      263       0.4052   0.564      262.1
+Synthetic KCl/LiCl (0-82 ppm Li) K_Ha        12      263    0.0001619   0.962       59.3
+Synthetic KCl/LiCl (0-82 ppm Li) K_TAN       12      263    1.117e-07   0.996       19.6
+Synthetic KCl/LiCl (0-82 ppm Li) K_cont      12      263    0.0003755   0.996       19.5
+Synthetic KCl/LiCl (0-82 ppm Li) K_SNV       12      263     0.001435   0.953       66.0
+Mine brine (0-737 ppm Li)        Li_raw      16      737        6.435   0.925      228.1
+Mine brine (0-737 ppm Li)        Li_Ha       16      737    0.0005434   0.991       77.4
+Mine brine (0-737 ppm Li)        Li_TAN      16      737    7.095e-07   0.993       69.2
+Mine brine (0-737 ppm Li)        Li_cont     16      737      0.00253   0.992       72.9
+Mine brine (0-737 ppm Li)        Li_SNV      16      737     0.004638   0.988       87.4
+Mine brine (0-737 ppm Li)        K_raw       16     1400       0.6185   0.912      471.5
+Mine brine (0-737 ppm Li)        K_Ha        16     1400    4.903e-05   0.989      163.0
+Mine brine (0-737 ppm Li)        K_TAN       16     1400    6.763e-08   0.996      100.7
+Mine brine (0-737 ppm Li)        K_cont      16     1400     0.000241   0.995      108.2
+Mine brine (0-737 ppm Li)        K_SNV       16     1400    0.0004281   0.977      235.0
+
+Table 3 of the paper reports the Halpha rows (Li_Ha, K_Ha); the others
+support the preprocessing comparison of Figure 9.
+range   = highest calibrated concentration (ppm of the analyte).
+s_y/x   = residual standard deviation of the fit, so the LOD carries the
+          window drift and matrix scatter seen across the calibration.
+
+================================================================================================
+FULL CALIBRATION PARAMETERS (Halpha internal standard)
+================================================================================================
+Synthetic KCl/LiCl (0-82 ppm Li) Li_Ha   slope=0.0009828 /ppm  intercept=0.01209  R2=0.9944  s_y/x=0.00208  LOD=7.0 ppm
+Synthetic KCl/LiCl (0-82 ppm Li) K_Ha    slope=0.0001619 /ppm  intercept=0.005379  R2=0.9620  s_y/x=0.00291  LOD=59.3 ppm
+Mine brine (0-737 ppm Li)        Li_Ha   slope=0.0005434 /ppm  intercept=0.02765  R2=0.9907  s_y/x=0.01274  LOD=77.4 ppm
+Mine brine (0-737 ppm Li)        K_Ha    slope=4.903e-05 /ppm  intercept=0.01684  R2=0.9886  s_y/x=0.002421  LOD=163.0 ppm
